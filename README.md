@@ -1,59 +1,55 @@
-# Hi there, I'm Charles! 👋
+```
+00000000  48 65 6C 6C 6F 2C 20 49  27 6D 20 43 68 61 72 6C  |Hello, I'm Charl|
+00000010  65 73 2E 0A                                       |es..|
+```
 
-I'm a tech enthusiast, currently pursuing a dual degree in **Computer Science & Engineering Technology** and **Cybersecurity**. My work spans various programming projects with a focus on **cybersecurity**, **game development**, and **backend systems**. One day, I hope to specialize in ethical hacking and work as a penetration tester, leveraging my technical skills to enhance digital security.
+# Hi, I'm Charles 👋
 
-## Check out my website, https://ch4rlesexe.github.io!
-## Check out my blog, https://3z0.org/user/charles!
----
+I take software apart to learn how to keep it safe. I'm pursuing a dual degree in **Computer Science & Engineering Technology** and **Cybersecurity**, training toward **penetration testing and red teaming**, and writing Java plugins for Minecraft networks on the side.
 
-## 🔍 About Me
-
-- 🌱 **Currently Learning:** Cybersecurity principles, game development, and web applications. I’m also diving into **malware development** and **ethical hacking**, with a focus on **cybersecurity pentesting** and digital defense.
-
-- 💻 **Languages & Skills:** I have hands-on experience with **C++**, **ASM**, **Java**, **Python**, and many others. While I am still learning, I enjoy expanding my knowledge and applying what I learn to projects. 
-
-- 🚀 **Recent Projects**:
-  - **Minecraft Plugins** – Customizable plugins that elevate gameplay with unique features and functionality. These can be found on my GitHub or my Spigot.
-  - **Web Development** – Building secure, user-friendly applications with **PHP** and **JavaScript**.
-  - **Control Systems Engineering** – Applied cybersecurity and systems automation in industrial environments during an internship.
-  - **Cybersecurity Learning** – Developing skills in penetration testing, malware development, and digital security through personal projects and coursework.
-  - **Backend Systems** – Constructed reliable, secure backend systems to support application logic and data management.
+- 🌐 **Website:** [ch4rlesexe.github.io](https://ch4rlesexe.github.io) (press `/` for a terminal, and there's a flag hidden somewhere)
+- ✍️ **Blog:** [3z0.org/user/charles](https://3z0.org/user/charles)
+- 📫 **Email:** [charles@z0group.com](mailto:charles@z0group.com)
 
 ---
+
+## 🛡️ Certifications
+
+- ✅ **CompTIA Security+**
+- 🎯 Working toward **OSCP**, **CRTO** and **CRTL**
+
+## 🔧 What I work on
+
+**Security**
+- [PassCrackViz](https://github.com/ch4rlesexe/PassCrackViz): a terminal visualizer for brute-force and dictionary attacks (C++)
+- [MaliciousPluginDetector](https://github.com/ch4rlesexe/MaliciousPluginDetector): detects malicious Minecraft server plugins (Java)
+- [Minecraft-Exploits](https://github.com/ch4rlesexe/Minecraft-Exploits): write-ups on major Minecraft security exploits
+- [keylogger](https://github.com/ch4rlesexe/keylogger): a Windows low-level keyboard hook, for education and authorized testing only (C++)
+
+**Minecraft server software**
+- [CQueueSystem](https://github.com/ch4rlesexe/CQueueSystem): BungeeCord player queues that start and stop servers through the Pterodactyl API
+- [rEconomy](https://github.com/ch4rlesexe/rEconomy): an SMP core for Paper 1.21, plus the Velocity suite [rWhitelist](https://github.com/ch4rlesexe/rWhitelist), [rPlaytime](https://github.com/ch4rlesexe/rPlaytime) and [rRandomizer](https://github.com/ch4rlesexe/rRandomizer)
+- Older plugins on [SpigotMC](https://www.spigotmc.org/members/corkscrew.2008400/)
+
+**Everything else**
+- [3z0](https://github.com/ch4rlesexe/3z0): the blog platform behind [3z0.org](https://3z0.org)
+- [RiotWatcher](https://github.com/ch4rlesexe/RiotWatcher): live tracking of what your Riot friends are playing (Python)
+
+## 💼 Experience
+
+- **Penetration testing**
+- **IT**
+- **Security infrastructure**
+- **Control systems engineering internship:** applied cybersecurity and systems automation in industrial environments.
+
+## 💻 Languages
+
+**C++**, **ASM**, **Java**, **Python**, **C**, **PHP**, **JavaScript**, **SQL**
 
 ## 🎯 Interests
 
-- **Software Development** – Building applications that are efficient, secure, and user-focused.
-- **Scripting** – Writing scripts to automate repetitive tasks and enhance productivity.
-- **Malware Analysis** – Exploring how malware operates to build defenses against it.
-- **Cybersecurity** – Protecting data and systems against unauthorized access.
-- **Data Analysis** – Gaining insights from data to support informed decisions.
-- **Video Games** – Immersing in game development and enjoying the latest in gaming.
-- **Ethical Hacking** – Learning to think like an attacker to improve system security.
-- **Machine Learning** – Understanding models that can make data-driven predictions.
-- **Web Development** – Creating responsive and user-friendly web applications.
-- **Networking** – Learning about how systems connect and share information.
-- **Databases** – Managing and structuring data for optimized retrieval and storage.
-- **Artificial Intelligence** – Exploring smart algorithms that can perform complex tasks.
-- **Blockchain** – Understanding decentralized systems and their secure applications.
-- **Cloud Computing** – Learning about scalable storage and compute resources online.
-- **Game Development** – Designing game mechanics and interactive experiences.
-- **User Experience (UX)** – Crafting user-centered designs for optimal interaction.
-- **Python Automation** – Utilizing Python for automating processes and tasks.
-- **IoT (Internet of Things)** – Exploring smart device connectivity and interactions.
-- **Virtualization** – Experimenting with virtual machines for isolated environments.
-- **Cryptography** – Securing data with encryption and advanced security techniques.
-- **Entrepreneurship** – Learning about launching and managing a tech-driven business.
-- **Project Management** – Building skills for organizing and leading projects effectively.
-- **Product Development** – Understanding the life cycle from idea to product launch.
-- **Digital Marketing** – Exploring strategies for engaging and reaching audiences online.
-
-> **Disclaimer:** Just because I am interested in these areas doesn’t mean I actually know anything about them yet. They’re just things I want to look into one day!
+Penetration testing and red teaming, malware analysis and development, web application security, networking, scripting and automation, and game development.
 
 ---
 
-## 📫 Connect With Me
-
-Explore my repositories to see what I’m working on, and feel free to reach out through issues or discussions here on GitHub. Let’s create something innovative together!
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ch4rlesexe&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ch4rlesexe&layout=compact&hide_border=true)
